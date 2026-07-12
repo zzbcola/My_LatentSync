@@ -1,0 +1,7 @@
+assets/
+checkpoints/
+output/
+temp/
+temp_smallface_matched/
+temp_smoke/
+tmp_outputs/
